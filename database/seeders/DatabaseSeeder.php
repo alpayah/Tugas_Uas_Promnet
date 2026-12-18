@@ -20,7 +20,7 @@ class DatabaseSeeder extends Seeder
             'updated_at' => now(),
         ]);
 
-        // akun pengunjung untuk coba coba
+        // akun pengunjung nyobain
         DB::table('users')->insert([
             'name' => 'Budi',
             'email' => 'budi@gmail.com',
